@@ -1,2 +1,2 @@
-# hw1_deep_learning_LORS
+# hw_DP_LORS_J3313
 
