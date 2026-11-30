@@ -1,2 +1,2 @@
-# ALL my homeworks DL. LORS_J3313
+# Все мои ДЗ находятся в разных ветках hw1, hw2, hw3. LORS_J3313 группа 4
 
