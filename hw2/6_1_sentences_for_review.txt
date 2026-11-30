@@ -1,0 +1,59 @@
+6.1 
+Типы: art, building, event, location, organization, other, person, product.
+
+01. The Glass Harbor received a positive review from the local newspaper .
+02. The gallery displayed Winter Orchard beside several sketches .
+03. Silent Bridges was screened in a small cinema on Friday .
+04. She borrowed A Map of Rain from the library .
+05. The orchestra performed Moonlit Roads before the interval .
+06. A critic compared Paper Lanterns with earlier independent films .
+07. The publisher released a new edition of Beyond the Dunes .
+08. Northgate Library opens early on weekdays .
+09. The meeting took place inside Cedar Hall .
+10. Visitors waited outside Riverside Museum before the doors opened .
+11. A new roof was installed at Maple Street Station .
+12. The group photographed Silver Tower from the courtyard .
+13. The new entrance of the Westfield Hospital building faces the main road .
+14. The concert was held at Harbor Theatre .
+15. The team prepared for the Northern Coast Marathon all summer .
+16. The Autumn Lantern Festival attracted many visitors .
+17. Several speakers attended the River Science Conference .
+18. The city hosted the Spring Chess Championship in April .
+19. The Green Valley Book Fair ended on Sunday .
+20. Local musicians performed at the Midwinter Jazz Festival .
+21. The organizers postponed the Coastal Film Awards .
+22. The train continued towards Lake Windermere after lunch .
+23. They rented a small flat in Amsterdam near a canal .
+24. Snow covered the slopes of Mount Fuji .
+25. The boat crossed Lake Geneva in the morning .
+26. A bus carried the visitors from Oxford to Bath .
+27. The path follows the banks of the River Thames .
+28. The research team traveled to Iceland for a field study .
+29. Cedar Research Institute published its annual report .
+30. The grant was awarded by North Coast Foundation .
+31. Blue Harbor Airlines opened a new route .
+32. The students joined Silver Oak University in September .
+33. Maple Robotics hired several engineers .
+34. The council consulted Riverbank Conservation Trust about the plan .
+35. Global Literacy Alliance organized a training workshop .
+36. The notice was translated into Swahili for the visitors .
+37. The class discussed the planet Neptune during the lesson .
+38. The manual is available in Finnish as well as the original .
+39. The telescope was pointed at Mars throughout the night .
+40. The guide explained several expressions in Welsh .
+41. The spacecraft sent images of Jupiter back to the ground .
+42. The museum label included a translation into Icelandic .
+43. Maya Collins presented her proposal at the meeting .
+44. The journalist interviewed Daniel Reed after the ceremony .
+45. Nora Patel prepared the slides with Leo Martin .
+46. The letter was signed by Amelia Brooks on Monday .
+47. Oliver Chen reviewed the final manuscript .
+48. The coach congratulated Sara Ahmed after the match .
+49. Elena Rossi joined the discussion by video call .
+50. The technician tested a ThinkPad X1 Carbon before the meeting .
+51. She photographed the garden with a Canon EOS R6 .
+52. The store displayed the new iPhone 15 near the entrance .
+53. The team used Adobe Photoshop to edit the images .
+54. He connected his Nintendo Switch to the television .
+55. The engineer installed Ubuntu 24.04 on the workstation .
+56. The courier delivered a Samsung Galaxy S24 to the office .
